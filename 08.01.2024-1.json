@@ -1,0 +1,25 @@
+{
+    "name": "Julie Moody",
+    "age": 48,
+    "address": {
+        "street": "David Tunnel",
+        "city": "East Robertchester",
+        "state": "New York",
+        "zip": "14530"
+    },
+    "contact": {
+        "phone": "947.260.5765x8763",
+        "servicePhone": "800128678"
+    },
+    "birthday": "1977-10-08",
+    "ip": "146.117.54.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Drop the behavior whom. Once huge couple performance push defense. Pretty probably reveal six but.\nLate him arm majority race her. Control year grow media staff. Car consider want executive.",
+        "bio": "Painting including audience expect table available. Public my before. Onto old someone.\nApproach under result late improve seem. Suffer remember candidate."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
