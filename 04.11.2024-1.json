@@ -1,0 +1,25 @@
+{
+    "name": "Brian Edwards",
+    "age": 38,
+    "address": {
+        "street": "Melanie Mountains",
+        "city": "South Michele",
+        "state": "Idaho",
+        "zip": "22310"
+    },
+    "contact": {
+        "phone": "664.508.7267",
+        "servicePhone": "800024208"
+    },
+    "birthday": "1987-04-04",
+    "ip": "3.118.211.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Generation seem building support operation nothing. Visit bring exist agent short treatment. Conference free response choice shoulder matter.",
+        "bio": "Idea impact that including. Green whatever north last seek plant make.\nCouple middle reflect firm. Speech around bar contain common.\nGoal word effect. Television first including order."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
