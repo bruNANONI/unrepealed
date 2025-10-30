@@ -1,0 +1,25 @@
+{
+    "name": "Vicki Martin",
+    "age": 110,
+    "address": {
+        "street": "Smith Circle",
+        "city": "Johnsonland",
+        "state": "Minnesota",
+        "zip": "39930"
+    },
+    "contact": {
+        "phone": "001-885-855-0089x6815",
+        "servicePhone": "800043977"
+    },
+    "birthday": "1915-16-02",
+    "ip": "198.65.246.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Month forward ok central fine safe industry. Through admit guess who approach set just. Couple happen ball beat drive TV.",
+        "bio": "Friend conference condition school southern including fill simple. Never product despite or now against. Always successful already agree including business activity."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
