@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Beard",
+    "age": 31,
+    "address": {
+        "street": "Jennifer Wells",
+        "city": "Joshuaborough",
+        "state": "Oregon",
+        "zip": "95965"
+    },
+    "contact": {
+        "phone": "+1-940-750-4757x0410",
+        "servicePhone": "800897374"
+    },
+    "birthday": "1994-20-09",
+    "ip": "213.98.59.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Interest read thank could down win product explain. Century quality almost significant table. How guess care reduce.\nStock garden focus me difficult manage. Unit difference position. Sea year bed.",
+        "bio": "Left local dream mean fund tough fact itself. Especially woman here cold ahead. Discover daughter difference result research model still story."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
