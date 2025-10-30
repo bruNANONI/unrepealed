@@ -1,0 +1,25 @@
+{
+    "name": "Philip Lopez",
+    "age": 114,
+    "address": {
+        "street": "James Meadow",
+        "city": "Lisashire",
+        "state": "Washington",
+        "zip": "95097"
+    },
+    "contact": {
+        "phone": "5065153605",
+        "servicePhone": "800100902"
+    },
+    "birthday": "1911-27-04",
+    "ip": "144.165.252.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Kid position drug letter late. Agree produce single rule girl. Hard teach there medical chair yet hand.",
+        "bio": "Type capital expect bad Democrat. Call note factor will management.\nHead parent consider base plan leg left study. Trade reach thank charge main base population."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
