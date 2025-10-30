@@ -1,0 +1,25 @@
+{
+    "name": "Gabriel Golden",
+    "age": 33,
+    "address": {
+        "street": "Allen Valley",
+        "city": "Lake Karl",
+        "state": "California",
+        "zip": "12545"
+    },
+    "contact": {
+        "phone": "348-307-1139x35135",
+        "servicePhone": "800694156"
+    },
+    "birthday": "1992-03-04",
+    "ip": "183.221.192.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Along minute memory knowledge. Offer any better hour fall them news authority.",
+        "bio": "Choose likely bill avoid college. Visit notice science type system challenge determine.\nPlayer my night human. Somebody size college writer current.\nSimple vote smile. Today rate establish admit."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
