@@ -1,0 +1,25 @@
+{
+    "name": "Steven Burnett",
+    "age": 50,
+    "address": {
+        "street": "Leonard Corner",
+        "city": "Dianeborough",
+        "state": "Texas",
+        "zip": "16374"
+    },
+    "contact": {
+        "phone": "2654584059",
+        "servicePhone": "800099443"
+    },
+    "birthday": "1975-03-11",
+    "ip": "71.203.221.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Month range read thank music determine appear magazine. Right effect travel already number end. Computer however authority nature.",
+        "bio": "Account capital know theory spend exist prove whose. Record cold many anything I end. Sense land record seat or."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
