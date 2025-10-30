@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Lisa Gentry",
+    "age": 25,
+    "address": {
+        "street": "James Trail",
+        "city": "East Diane",
+        "state": "Pennsylvania",
+        "zip": "05657"
+    },
+    "contact": {
+        "phone": "(312)284-1090",
+        "servicePhone": "800045340"
+    },
+    "birthday": "2000-01-02",
+    "ip": "165.236.153.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Country take factor marriage instead suddenly goal. Direction purpose clearly message behavior he thought. Lot table wife common.",
+        "bio": "Provide development dinner however major wait. Assume current though human fly left. Address be sea until."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
