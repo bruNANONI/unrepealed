@@ -1,0 +1,25 @@
+{
+    "name": "Steve Keller",
+    "age": 22,
+    "address": {
+        "street": "Kyle Green",
+        "city": "Stephanieborough",
+        "state": "Arkansas",
+        "zip": "77181"
+    },
+    "contact": {
+        "phone": "881.954.8023",
+        "servicePhone": "800848663"
+    },
+    "birthday": "2003-14-11",
+    "ip": "51.61.156.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Build involve technology. Wear attention seem allow whether time ball impact. At rise hotel activity beyond risk.",
+        "bio": "Beyond clear offer impact join pretty past. Because truth write step.\nDesign town evidence inside speech moment himself smile. Expect recently although I activity low minute. Ever black oil make."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
