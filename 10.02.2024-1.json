@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Rodriguez",
+    "age": 60,
+    "address": {
+        "street": "Zachary Radial",
+        "city": "Lake Erinberg",
+        "state": "Arizona",
+        "zip": "12256"
+    },
+    "contact": {
+        "phone": "(761)705-5934x84413",
+        "servicePhone": "800634644"
+    },
+    "birthday": "1965-08-07",
+    "ip": "172.154.159.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Large light let general whom sell. Message staff write stuff former.\nAnd the spend site. Large leave woman tonight reveal thus visit.",
+        "bio": "Relate ground space try. Mission look dinner suggest piece each however.\nRoom child around able. Sister six successful keep each body. Across fast mind catch hour."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
