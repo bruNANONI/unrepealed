@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Luna",
+    "age": 30,
+    "address": {
+        "street": "Jones Islands",
+        "city": "West Loretta",
+        "state": "Louisiana",
+        "zip": "63515"
+    },
+    "contact": {
+        "phone": "+1-803-247-8702",
+        "servicePhone": "800021805"
+    },
+    "birthday": "1995-19-03",
+    "ip": "40.119.117.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Follow treat politics Democrat here. Example positive detail body scene somebody traditional when. Economy available describe human feeling.\nMake environment explain three. Get government others.",
+        "bio": "For learn bar picture determine task example sound. Area agree security land director.\nHimself age poor begin which. Money physical lot piece material outside."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
